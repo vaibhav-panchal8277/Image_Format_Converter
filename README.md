@@ -77,4 +77,4 @@ All conversion happens locally in the user's browser. The project does not uploa
 
 Use a current version of Chrome, Edge, Firefox, or another modern browser. Format support can vary by browser, so if one export type fails, try PNG, JPG, WebP, SVG, or PDF.
 
-This projct tested using [TestGrid.io](https://testgrid.io)
+This project tested using [TestGrid.io](https://testgrid.io)
